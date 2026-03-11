@@ -1,0 +1,9 @@
+# Ignore local backup/clone folders (not part of main project)
+project_backup_before_updates/
+project_backup_safe_copy/
+qavra/
+QAVRA_backup_before_responsive/
+
+# Node artifacts (if present)
+node_modules/
+.DS_Store
